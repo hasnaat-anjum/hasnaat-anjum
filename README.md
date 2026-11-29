@@ -86,6 +86,8 @@ and small business owners. *(Daily Project Series — Day 3: SEO, 12 Nov 2026)*
 
 **[AI Lead Qualifier](https://github.com/hasnaat-anjum/ai-lead-qualifier)** — score every inbound freelance lead in seconds: a 0–100 score across budget, scope, timeline, fit and professionalism, 15 red flags (free work, pay-when-paid, unlimited revisions) with the exact words that triggered them, 8 green flags, and a ready-to-send first reply in 3 tones — plus batch CSV scoring and a lead pipeline with win-rate stats. Built with Python (standard library only), no API key needed, for freelancers, agencies and small business owners. *(Daily Project Series — Day 19: AI Automation, 28 Nov 2026)*
 
+**[Marketing Campaign Planner](https://github.com/hasnaat-anjum/marketing-campaign-planner)** — plan campaigns, track real weekly results, forecast pacing and produce a client-ready report: campaign planning with budgets and targets, weekly results logging and CSV import from ad-platform exports, CTR/CPC/CPA/ROAS metrics with break-even ROAS, Scale/Keep/Fix/Pause verdicts, budget reallocation suggestions and a UTM builder. Built with Python (standard library only), no API key needed, for freelancers, marketers, agencies and small business owners. *(Daily Project Series — Day 20: Digital Marketing, 29 Nov 2026)*
+
 ### 🚀 Daily Project Series
 
 I ship **one practical project every day**, rotating through AI Automation,
@@ -114,6 +116,7 @@ marketers and small business owners.
 | 17 | Marketplace Seller Tools | [Multi-Marketplace Listing Publisher](https://github.com/hasnaat-anjum/multi-marketplace-listing-publisher) |
 | 18 | Frontend Development | [Freelance Client Portal Builder](https://github.com/hasnaat-anjum/freelance-client-portal) |
 | 19 | AI Automation | [AI Lead Qualifier](https://github.com/hasnaat-anjum/ai-lead-qualifier) |
+| 20 | Digital Marketing | [Marketing Campaign Planner](https://github.com/hasnaat-anjum/marketing-campaign-planner) |
 
 ### 📊 GitHub stats
 
