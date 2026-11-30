@@ -88,6 +88,8 @@ and small business owners. *(Daily Project Series — Day 3: SEO, 12 Nov 2026)*
 
 **[Marketing Campaign Planner](https://github.com/hasnaat-anjum/marketing-campaign-planner)** — plan campaigns, track real weekly results, forecast pacing and produce a client-ready report: campaign planning with budgets and targets, weekly results logging and CSV import from ad-platform exports, CTR/CPC/CPA/ROAS metrics with break-even ROAS, Scale/Keep/Fix/Pause verdicts, budget reallocation suggestions and a UTM builder. Built with Python (standard library only), no API key needed, for freelancers, marketers, agencies and small business owners. *(Daily Project Series — Day 20: Digital Marketing, 29 Nov 2026)*
 
+**[E-commerce SEO Auditor](https://github.com/hasnaat-anjum/ecommerce-seo-auditor)** — audit a whole online store's SEO from the terminal: crawl from the sitemap, score every product and category page 0–100, and get a prioritised fix list for missing Product schema, thin or copied descriptions, duplicate titles, faceted-URL traps, orphan products, broken links and out-of-stock contradictions — with snapshots to track the score over time. Built with Python (standard library only), no API key needed, for online stores, eBay sellers and small business owners. *(Daily Project Series — Day 21: SEO, 30 Nov 2026)*
+
 ### 🚀 Daily Project Series
 
 I ship **one practical project every day**, rotating through AI Automation,
@@ -117,6 +119,7 @@ marketers and small business owners.
 | 18 | Frontend Development | [Freelance Client Portal Builder](https://github.com/hasnaat-anjum/freelance-client-portal) |
 | 19 | AI Automation | [AI Lead Qualifier](https://github.com/hasnaat-anjum/ai-lead-qualifier) |
 | 20 | Digital Marketing | [Marketing Campaign Planner](https://github.com/hasnaat-anjum/marketing-campaign-planner) |
+| 21 | SEO | [E-commerce SEO Auditor](https://github.com/hasnaat-anjum/ecommerce-seo-auditor) |
 
 ### 📊 GitHub stats
 
