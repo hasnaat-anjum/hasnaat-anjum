@@ -90,6 +90,8 @@ and small business owners. *(Daily Project Series — Day 3: SEO, 12 Nov 2026)*
 
 **[E-commerce SEO Auditor](https://github.com/hasnaat-anjum/ecommerce-seo-auditor)** — audit a whole online store's SEO from the terminal: crawl from the sitemap, score every product and category page 0–100, and get a prioritised fix list for missing Product schema, thin or copied descriptions, duplicate titles, faceted-URL traps, orphan products, broken links and out-of-stock contradictions — with snapshots to track the score over time. Built with Python (standard library only), no API key needed, for online stores, eBay sellers and small business owners. *(Daily Project Series — Day 21: SEO, 30 Nov 2026)*
 
+**[eBay Winning Product Finder](https://github.com/hasnaat-anjum/ebay-winning-product-finder)** — find winning dropshipping products from eBay sold-listings data: import sold listings, score every product idea 0–100 on demand, competition, margin and risk, and keep a research shortlist with trends and alerts — the free local alternative to $29+/month research SaaS. Built with Python (standard library only), no API key needed, for dropshippers, eBay sellers and small business owners. *(Daily Project Series — Day 22: eBay Dropshipping, 1 Dec 2026)*
+
 ### 🚀 Daily Project Series
 
 I ship **one practical project every day**, rotating through AI Automation,
@@ -120,6 +122,7 @@ marketers and small business owners.
 | 19 | AI Automation | [AI Lead Qualifier](https://github.com/hasnaat-anjum/ai-lead-qualifier) |
 | 20 | Digital Marketing | [Marketing Campaign Planner](https://github.com/hasnaat-anjum/marketing-campaign-planner) |
 | 21 | SEO | [E-commerce SEO Auditor](https://github.com/hasnaat-anjum/ecommerce-seo-auditor) |
+| 22 | eBay Dropshipping | [eBay Winning Product Finder](https://github.com/hasnaat-anjum/ebay-winning-product-finder) |
 
 ### 📊 GitHub stats
 
