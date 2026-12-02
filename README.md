@@ -92,6 +92,8 @@ and small business owners. *(Daily Project Series — Day 3: SEO, 12 Nov 2026)*
 
 **[eBay Winning Product Finder](https://github.com/hasnaat-anjum/ebay-winning-product-finder)** — find winning dropshipping products from eBay sold-listings data: import sold listings, score every product idea 0–100 on demand, competition, margin and risk, and keep a research shortlist with trends and alerts — the free local alternative to $29+/month research SaaS. Built with Python (standard library only), no API key needed, for dropshippers, eBay sellers and small business owners. *(Daily Project Series — Day 22: eBay Dropshipping, 1 Dec 2026)*
 
+**[Multi-Marketplace Payout Reconciler](https://github.com/hasnaat-anjum/multi-marketplace-payout-reconciler)** — reconcile every payout across eBay, Etsy, Amazon and more against your orders and fees: import payout CSVs, match payouts to orders, and flag missing, short, duplicate, late and fee-mismatched payouts, with a monthly P&L and a tax-ready summary — the free local alternative to $19+/month accounting SaaS. Built with Python (standard library only), no API key needed, for multi-marketplace sellers and small business owners. *(Daily Project Series — Day 23: Marketplace Seller Tools, 2 Dec 2026)*
+
 ### 🚀 Daily Project Series
 
 I ship **one practical project every day**, rotating through AI Automation,
@@ -123,6 +125,7 @@ marketers and small business owners.
 | 20 | Digital Marketing | [Marketing Campaign Planner](https://github.com/hasnaat-anjum/marketing-campaign-planner) |
 | 21 | SEO | [E-commerce SEO Auditor](https://github.com/hasnaat-anjum/ecommerce-seo-auditor) |
 | 22 | eBay Dropshipping | [eBay Winning Product Finder](https://github.com/hasnaat-anjum/ebay-winning-product-finder) |
+| 23 | Marketplace Seller Tools | [Multi-Marketplace Payout Reconciler](https://github.com/hasnaat-anjum/multi-marketplace-payout-reconciler) |
 
 ### 📊 GitHub stats
 
