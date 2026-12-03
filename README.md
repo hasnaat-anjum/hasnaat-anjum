@@ -94,6 +94,8 @@ and small business owners. *(Daily Project Series — Day 3: SEO, 12 Nov 2026)*
 
 **[Multi-Marketplace Payout Reconciler](https://github.com/hasnaat-anjum/multi-marketplace-payout-reconciler)** — reconcile every payout across eBay, Etsy, Amazon and more against your orders and fees: import payout CSVs, match payouts to orders, and flag missing, short, duplicate, late and fee-mismatched payouts, with a monthly P&L and a tax-ready summary — the free local alternative to $19+/month accounting SaaS. Built with Python (standard library only), no API key needed, for multi-marketplace sellers and small business owners. *(Daily Project Series — Day 23: Marketplace Seller Tools, 2 Dec 2026)*
 
+**[Freelance Discovery Call Kit](https://github.com/hasnaat-anjum/freelance-discovery-call-kit)** — run a first call with a new client like a pro: prep with a timed agenda and question bank, live call mode with a per-section countdown and red flags, a BANT qualification score 0–100, a 5-line recap and 3 follow-up email drafts — plus dashboard stats and JSON/CSV/Markdown export. Free, offline, no account. Built with HTML, CSS and vanilla JavaScript for freelancers, sellers and small business owners. *(Daily Project Series — Day 24: Frontend Development, 3 Dec 2026)*
+
 ### 🚀 Daily Project Series
 
 I ship **one practical project every day**, rotating through AI Automation,
@@ -126,6 +128,7 @@ marketers and small business owners.
 | 21 | SEO | [E-commerce SEO Auditor](https://github.com/hasnaat-anjum/ecommerce-seo-auditor) |
 | 22 | eBay Dropshipping | [eBay Winning Product Finder](https://github.com/hasnaat-anjum/ebay-winning-product-finder) |
 | 23 | Marketplace Seller Tools | [Multi-Marketplace Payout Reconciler](https://github.com/hasnaat-anjum/multi-marketplace-payout-reconciler) |
+| 24 | Frontend Development | [Freelance Discovery Call Kit](https://github.com/hasnaat-anjum/freelance-discovery-call-kit) |
 
 ### 📊 GitHub stats
 
