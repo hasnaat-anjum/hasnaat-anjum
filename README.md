@@ -96,6 +96,8 @@ and small business owners. *(Daily Project Series — Day 3: SEO, 12 Nov 2026)*
 
 **[Freelance Discovery Call Kit](https://github.com/hasnaat-anjum/freelance-discovery-call-kit)** — run a first call with a new client like a pro: prep with a timed agenda and question bank, live call mode with a per-section countdown and red flags, a BANT qualification score 0–100, a 5-line recap and 3 follow-up email drafts — plus dashboard stats and JSON/CSV/Markdown export. Free, offline, no account. Built with HTML, CSS and vanilla JavaScript for freelancers, sellers and small business owners. *(Daily Project Series — Day 24: Frontend Development, 3 Dec 2026)*
 
+**[AI Returns & Refund Manager](https://github.com/hasnaat-anjum/ai-returns-refund-manager)** — run the whole returns workflow for eBay, Etsy, Amazon and Facebook sales: classify return reasons, track response deadlines, compare exact-cent refund options, flag repeat and abusive buyers, and draft buyer messages — the free local alternative to $30+/month returns SaaS. Built with Python (standard library only), no API key needed, for marketplace sellers and small business owners. *(Daily Project Series — Day 25: AI Automation, 4 Dec 2026)*
+
 ### 🚀 Daily Project Series
 
 I ship **one practical project every day**, rotating through AI Automation,
@@ -129,6 +131,7 @@ marketers and small business owners.
 | 22 | eBay Dropshipping | [eBay Winning Product Finder](https://github.com/hasnaat-anjum/ebay-winning-product-finder) |
 | 23 | Marketplace Seller Tools | [Multi-Marketplace Payout Reconciler](https://github.com/hasnaat-anjum/multi-marketplace-payout-reconciler) |
 | 24 | Frontend Development | [Freelance Discovery Call Kit](https://github.com/hasnaat-anjum/freelance-discovery-call-kit) |
+| 25 | AI Automation | [AI Returns & Refund Manager](https://github.com/hasnaat-anjum/ai-returns-refund-manager) |
 
 ### 📊 GitHub stats
 
