@@ -98,6 +98,9 @@ and small business owners. *(Daily Project Series — Day 3: SEO, 12 Nov 2026)*
 
 **[AI Returns & Refund Manager](https://github.com/hasnaat-anjum/ai-returns-refund-manager)** — run the whole returns workflow for eBay, Etsy, Amazon and Facebook sales: classify return reasons, track response deadlines, compare exact-cent refund options, flag repeat and abusive buyers, and draft buyer messages — the free local alternative to $30+/month returns SaaS. Built with Python (standard library only), no API key needed, for marketplace sellers and small business owners. *(Daily Project Series — Day 25: AI Automation, 4 Dec 2026)*
 
+**[Marketing Funnel Analyzer](https://github.com/hasnaat-anjum/marketing-funnel-analyzer)** — turn a real leads CSV into a full funnel diagnosis: stage-by-stage conversion and drop-off, named bottleneck detection, per-channel attribution and CAC, cohort conversion, time-in-stage and stalled-lead alerts, and won + pipeline revenue — the free local alternative to $99/month funnel SaaS. Built with Python (standard library only), no API key needed, for freelancers, marketers, agencies and small business owners. *(Daily Project Series — Day 26: Digital Marketing, 5 Dec 2026)*
+
+
 ### 🚀 Daily Project Series
 
 I ship **one practical project every day**, rotating through AI Automation,
@@ -132,6 +135,7 @@ marketers and small business owners.
 | 23 | Marketplace Seller Tools | [Multi-Marketplace Payout Reconciler](https://github.com/hasnaat-anjum/multi-marketplace-payout-reconciler) |
 | 24 | Frontend Development | [Freelance Discovery Call Kit](https://github.com/hasnaat-anjum/freelance-discovery-call-kit) |
 | 25 | AI Automation | [AI Returns & Refund Manager](https://github.com/hasnaat-anjum/ai-returns-refund-manager) |
+| 26 | Digital Marketing | [Marketing Funnel Analyzer](https://github.com/hasnaat-anjum/marketing-funnel-analyzer) |
 
 ### 📊 GitHub stats
 
