@@ -100,6 +100,8 @@ and small business owners. *(Daily Project Series — Day 3: SEO, 12 Nov 2026)*
 
 **[Marketing Funnel Analyzer](https://github.com/hasnaat-anjum/marketing-funnel-analyzer)** — turn a real leads CSV into a full funnel diagnosis: stage-by-stage conversion and drop-off, named bottleneck detection, per-channel attribution and CAC, cohort conversion, time-in-stage and stalled-lead alerts, and won + pipeline revenue — the free local alternative to $99/month funnel SaaS. Built with Python (standard library only), no API key needed, for freelancers, marketers, agencies and small business owners. *(Daily Project Series — Day 26: Digital Marketing, 5 Dec 2026)*
 
+**[SEO Change Tracker](https://github.com/hasnaat-anjum/seo-change-tracker)** — did that SEO change actually work? Log every title, meta, H1, content, schema or redirect change per URL with a hypothesis, import Google Search Console Pages exports as dated snapshots, and get a before/after verdict — IMPROVED, HURT or NO CLEAR CHANGE — with a keep/revert recommendation, plus a dashboard, alerts and client-ready reports. Built with Python (standard library only), no API key needed, for freelancers, SEO consultants, marketers and small business owners. *(Daily Project Series — Day 27: SEO, 6 Dec 2026)*
+
 
 ### 🚀 Daily Project Series
 
@@ -136,6 +138,7 @@ marketers and small business owners.
 | 24 | Frontend Development | [Freelance Discovery Call Kit](https://github.com/hasnaat-anjum/freelance-discovery-call-kit) |
 | 25 | AI Automation | [AI Returns & Refund Manager](https://github.com/hasnaat-anjum/ai-returns-refund-manager) |
 | 26 | Digital Marketing | [Marketing Funnel Analyzer](https://github.com/hasnaat-anjum/marketing-funnel-analyzer) |
+| 27 | SEO | [SEO Change Tracker](https://github.com/hasnaat-anjum/seo-change-tracker) |
 
 ### 📊 GitHub stats
 
