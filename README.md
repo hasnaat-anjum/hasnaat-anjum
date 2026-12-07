@@ -102,6 +102,8 @@ and small business owners. *(Daily Project Series — Day 3: SEO, 12 Nov 2026)*
 
 **[SEO Change Tracker](https://github.com/hasnaat-anjum/seo-change-tracker)** — did that SEO change actually work? Log every title, meta, H1, content, schema or redirect change per URL with a hypothesis, import Google Search Console Pages exports as dated snapshots, and get a before/after verdict — IMPROVED, HURT or NO CLEAR CHANGE — with a keep/revert recommendation, plus a dashboard, alerts and client-ready reports. Built with Python (standard library only), no API key needed, for freelancers, SEO consultants, marketers and small business owners. *(Daily Project Series — Day 27: SEO, 6 Dec 2026)*
 
+**[eBay Seller Performance Guardian](https://github.com/hasnaat-anjum/ebay-seller-performance-guardian)** — track your eBay account health before the 20th evaluation: import Seller Hub CSVs, keep a dated history of defect, late-shipment, case and tracking rates, see your level against eBay's published standards, get a countdown and "you can afford N more defects" headroom, and find out which supplier is hurting your account — the free local alternative to paid performance-monitoring SaaS. Built with Python (standard library only), no API key needed, for dropshippers, eBay sellers and small business owners. *(Daily Project Series — Day 28: eBay Dropshipping, 7 Dec 2026)*
+
 
 ### 🚀 Daily Project Series
 
@@ -139,6 +141,7 @@ marketers and small business owners.
 | 25 | AI Automation | [AI Returns & Refund Manager](https://github.com/hasnaat-anjum/ai-returns-refund-manager) |
 | 26 | Digital Marketing | [Marketing Funnel Analyzer](https://github.com/hasnaat-anjum/marketing-funnel-analyzer) |
 | 27 | SEO | [SEO Change Tracker](https://github.com/hasnaat-anjum/seo-change-tracker) |
+| 28 | eBay Dropshipping | [eBay Seller Performance Guardian](https://github.com/hasnaat-anjum/ebay-seller-performance-guardian) |
 
 ### 📊 GitHub stats
 
