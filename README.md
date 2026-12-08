@@ -104,6 +104,8 @@ and small business owners. *(Daily Project Series — Day 3: SEO, 12 Nov 2026)*
 
 **[eBay Seller Performance Guardian](https://github.com/hasnaat-anjum/ebay-seller-performance-guardian)** — track your eBay account health before the 20th evaluation: import Seller Hub CSVs, keep a dated history of defect, late-shipment, case and tracking rates, see your level against eBay's published standards, get a countdown and "you can afford N more defects" headroom, and find out which supplier is hurting your account — the free local alternative to paid performance-monitoring SaaS. Built with Python (standard library only), no API key needed, for dropshippers, eBay sellers and small business owners. *(Daily Project Series — Day 28: eBay Dropshipping, 7 Dec 2026)*
 
+**[eBay Store Subscription Optimizer](https://github.com/hasnaat-anjum/ebay-store-subscription-optimizer)** — find the cheapest eBay Store tier from your real monthly sales: import sales CSVs, compute the true monthly bill for every tier (subscription + final value fees + per-order fees + insertion fees), get a switch-or-stay recommendation, plan what-if growth, and get alerts when your tier stops paying for itself — the free local alternative to one-shot fee calculators. Built with Python (standard library only), no API key needed, for eBay sellers, dropshippers and small business owners. *(Daily Project Series — Day 29: Marketplace Seller Tools, 8 Dec 2026)*
+
 
 ### 🚀 Daily Project Series
 
@@ -142,6 +144,7 @@ marketers and small business owners.
 | 26 | Digital Marketing | [Marketing Funnel Analyzer](https://github.com/hasnaat-anjum/marketing-funnel-analyzer) |
 | 27 | SEO | [SEO Change Tracker](https://github.com/hasnaat-anjum/seo-change-tracker) |
 | 28 | eBay Dropshipping | [eBay Seller Performance Guardian](https://github.com/hasnaat-anjum/ebay-seller-performance-guardian) |
+| 29 | Marketplace Seller Tools | [eBay Store Subscription Optimizer](https://github.com/hasnaat-anjum/ebay-store-subscription-optimizer) |
 
 ### 📊 GitHub stats
 
