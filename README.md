@@ -106,6 +106,8 @@ and small business owners. *(Daily Project Series — Day 3: SEO, 12 Nov 2026)*
 
 **[eBay Store Subscription Optimizer](https://github.com/hasnaat-anjum/ebay-store-subscription-optimizer)** — find the cheapest eBay Store tier from your real monthly sales: import sales CSVs, compute the true monthly bill for every tier (subscription + final value fees + per-order fees + insertion fees), get a switch-or-stay recommendation, plan what-if growth, and get alerts when your tier stops paying for itself — the free local alternative to one-shot fee calculators. Built with Python (standard library only), no API key needed, for eBay sellers, dropshippers and small business owners. *(Daily Project Series — Day 29: Marketplace Seller Tools, 8 Dec 2026)*
 
+**[Freelance Review Request Kit](https://github.com/hasnaat-anjum/freelance-review-request-kit)** — never forget to ask a happy client for a review: track every ask across Google, LinkedIn, Upwork, Fiverr, Facebook and Trustpilot, get follow-up reminders before a client goes quiet, copy a ready-to-send ask in 3 tones, and build a branded "leave a review" page to share — the free offline alternative to $19–49/month review SaaS. Built with HTML, CSS and vanilla JavaScript, no account, no backend, for freelancers, sellers and small business owners. *(Daily Project Series — Day 30: Frontend Development, 9 Dec 2026)*
+
 
 ### 🚀 Daily Project Series
 
@@ -145,6 +147,7 @@ marketers and small business owners.
 | 27 | SEO | [SEO Change Tracker](https://github.com/hasnaat-anjum/seo-change-tracker) |
 | 28 | eBay Dropshipping | [eBay Seller Performance Guardian](https://github.com/hasnaat-anjum/ebay-seller-performance-guardian) |
 | 29 | Marketplace Seller Tools | [eBay Store Subscription Optimizer](https://github.com/hasnaat-anjum/ebay-store-subscription-optimizer) |
+| 30 | Frontend Development | [Freelance Review Request Kit](https://github.com/hasnaat-anjum/freelance-review-request-kit) |
 
 ### 📊 GitHub stats
 
