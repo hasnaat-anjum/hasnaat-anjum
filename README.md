@@ -108,6 +108,8 @@ and small business owners. *(Daily Project Series — Day 3: SEO, 12 Nov 2026)*
 
 **[Freelance Review Request Kit](https://github.com/hasnaat-anjum/freelance-review-request-kit)** — never forget to ask a happy client for a review: track every ask across Google, LinkedIn, Upwork, Fiverr, Facebook and Trustpilot, get follow-up reminders before a client goes quiet, copy a ready-to-send ask in 3 tones, and build a branded "leave a review" page to share — the free offline alternative to $19–49/month review SaaS. Built with HTML, CSS and vanilla JavaScript, no account, no backend, for freelancers, sellers and small business owners. *(Daily Project Series — Day 30: Frontend Development, 9 Dec 2026)*
 
+**[AI Content Repurposer](https://github.com/hasnaat-anjum/ai-content-repurposer)** — write once, post everywhere: turn one blog post, transcript or long post into native content for LinkedIn, X, Instagram, Facebook, newsletters and video scripts, with 6 scored hook styles, 7 platform formatters, transparent 0–100 platform-fit scoring, session history and batch mode. Built with Python (standard library only), no API key needed, for freelancers, creators, marketers and small business owners. *(Daily Project Series — Day 31: AI Automation, 10 Dec 2026)*
+
 
 ### 🚀 Daily Project Series
 
@@ -148,6 +150,7 @@ marketers and small business owners.
 | 28 | eBay Dropshipping | [eBay Seller Performance Guardian](https://github.com/hasnaat-anjum/ebay-seller-performance-guardian) |
 | 29 | Marketplace Seller Tools | [eBay Store Subscription Optimizer](https://github.com/hasnaat-anjum/ebay-store-subscription-optimizer) |
 | 30 | Frontend Development | [Freelance Review Request Kit](https://github.com/hasnaat-anjum/freelance-review-request-kit) |
+| 31 | AI Automation | [AI Content Repurposer](https://github.com/hasnaat-anjum/ai-content-repurposer) |
 
 ### 📊 GitHub stats
 
