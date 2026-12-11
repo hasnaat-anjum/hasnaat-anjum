@@ -110,6 +110,8 @@ and small business owners. *(Daily Project Series — Day 3: SEO, 12 Nov 2026)*
 
 **[AI Content Repurposer](https://github.com/hasnaat-anjum/ai-content-repurposer)** — write once, post everywhere: turn one blog post, transcript or long post into native content for LinkedIn, X, Instagram, Facebook, newsletters and video scripts, with 6 scored hook styles, 7 platform formatters, transparent 0–100 platform-fit scoring, session history and batch mode. Built with Python (standard library only), no API key needed, for freelancers, creators, marketers and small business owners. *(Daily Project Series — Day 31: AI Automation, 10 Dec 2026)*
 
+**[Client Marketing Report Builder](https://github.com/hasnaat-anjum/client-marketing-report-builder)** — turn Google Ads, Meta Ads, GA4 and Search Console CSV exports into a white-label client report: month-over-month comparison, per-channel and per-campaign KPIs, goal tracking, wasted-spend and best-campaign insights, and HTML/Markdown/JSON/CSV exports plus a ready-to-send email summary — the free offline alternative to $20/client/month reporting SaaS. Built with Python (standard library only), no API key needed, for freelancers, marketers, agencies and small business owners. *(Daily Project Series — Day 32: Digital Marketing, 11 Dec 2026)*
+
 
 ### 🚀 Daily Project Series
 
@@ -151,6 +153,7 @@ marketers and small business owners.
 | 29 | Marketplace Seller Tools | [eBay Store Subscription Optimizer](https://github.com/hasnaat-anjum/ebay-store-subscription-optimizer) |
 | 30 | Frontend Development | [Freelance Review Request Kit](https://github.com/hasnaat-anjum/freelance-review-request-kit) |
 | 31 | AI Automation | [AI Content Repurposer](https://github.com/hasnaat-anjum/ai-content-repurposer) |
+| 32 | Digital Marketing | [Client Marketing Report Builder](https://github.com/hasnaat-anjum/client-marketing-report-builder) |
 
 ### 📊 GitHub stats
 
