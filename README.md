@@ -112,6 +112,8 @@ and small business owners. *(Daily Project Series — Day 3: SEO, 12 Nov 2026)*
 
 **[Client Marketing Report Builder](https://github.com/hasnaat-anjum/client-marketing-report-builder)** — turn Google Ads, Meta Ads, GA4 and Search Console CSV exports into a white-label client report: month-over-month comparison, per-channel and per-campaign KPIs, goal tracking, wasted-spend and best-campaign insights, and HTML/Markdown/JSON/CSV exports plus a ready-to-send email summary — the free offline alternative to $20/client/month reporting SaaS. Built with Python (standard library only), no API key needed, for freelancers, marketers, agencies and small business owners. *(Daily Project Series — Day 32: Digital Marketing, 11 Dec 2026)*
 
+**[SEO Opportunity Finder](https://github.com/hasnaat-anjum/seo-opportunity-finder)** — turn Google Search Console exports into a ranked SEO action plan: striking-distance keywords, CTR gaps, zero-click and question queries, keyword cannibalization, page-level upside, brand vs non-brand split and content-decay comparison between periods — with estimated click potential and tracked tasks, the free local alternative to $49+/month opportunity-report tools. Built with Python (standard library only), no API key needed, for freelancers, SEO consultants, marketers and small business owners. *(Daily Project Series — Day 33: SEO, 12 Dec 2026)*
+
 
 ### 🚀 Daily Project Series
 
@@ -154,6 +156,7 @@ marketers and small business owners.
 | 30 | Frontend Development | [Freelance Review Request Kit](https://github.com/hasnaat-anjum/freelance-review-request-kit) |
 | 31 | AI Automation | [AI Content Repurposer](https://github.com/hasnaat-anjum/ai-content-repurposer) |
 | 32 | Digital Marketing | [Client Marketing Report Builder](https://github.com/hasnaat-anjum/client-marketing-report-builder) |
+| 33 | SEO | [SEO Opportunity Finder](https://github.com/hasnaat-anjum/seo-opportunity-finder) |
 
 ### 📊 GitHub stats
 
