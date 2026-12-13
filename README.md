@@ -115,6 +115,8 @@ and small business owners. *(Daily Project Series — Day 3: SEO, 12 Nov 2026)*
 **[SEO Opportunity Finder](https://github.com/hasnaat-anjum/seo-opportunity-finder)** — turn Google Search Console exports into a ranked SEO action plan: striking-distance keywords, CTR gaps, zero-click and question queries, keyword cannibalization, page-level upside, brand vs non-brand split and content-decay comparison between periods — with estimated click potential and tracked tasks, the free local alternative to $49+/month opportunity-report tools. Built with Python (standard library only), no API key needed, for freelancers, SEO consultants, marketers and small business owners. *(Daily Project Series — Day 33: SEO, 12 Dec 2026)*
 
 
+**[eBay VeRO Risk Checker](https://github.com/hasnaat-anjum/ebay-vero-risk-checker)** — audit a dropshipping listing before you publish: title, description, Brand specific, category and supplier source checked for VeRO trademark takedown risk and retail-source policy signals, with a 0–100 risk score, findings with exact fixes, batch CSV scanning and custom blocklists — the free offline alternative to paid dropshipping suites. Built with Python (standard library only), no API key needed, for eBay sellers, dropshippers and small business owners. *(Daily Project Series — Day 34: eBay Dropshipping, 13 Dec 2026)*
+
 ### 🚀 Daily Project Series
 
 I ship **one practical project every day**, rotating through AI Automation,
@@ -157,6 +159,7 @@ marketers and small business owners.
 | 31 | AI Automation | [AI Content Repurposer](https://github.com/hasnaat-anjum/ai-content-repurposer) |
 | 32 | Digital Marketing | [Client Marketing Report Builder](https://github.com/hasnaat-anjum/client-marketing-report-builder) |
 | 33 | SEO | [SEO Opportunity Finder](https://github.com/hasnaat-anjum/seo-opportunity-finder) |
+| 34 | eBay Dropshipping | [eBay VeRO Risk Checker](https://github.com/hasnaat-anjum/ebay-vero-risk-checker) |
 
 ### 📊 GitHub stats
 
