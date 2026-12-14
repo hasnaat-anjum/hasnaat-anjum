@@ -117,6 +117,8 @@ and small business owners. *(Daily Project Series — Day 3: SEO, 12 Nov 2026)*
 
 **[eBay VeRO Risk Checker](https://github.com/hasnaat-anjum/ebay-vero-risk-checker)** — audit a dropshipping listing before you publish: title, description, Brand specific, category and supplier source checked for VeRO trademark takedown risk and retail-source policy signals, with a 0–100 risk score, findings with exact fixes, batch CSV scanning and custom blocklists — the free offline alternative to paid dropshipping suites. Built with Python (standard library only), no API key needed, for eBay sellers, dropshippers and small business owners. *(Daily Project Series — Day 34: eBay Dropshipping, 13 Dec 2026)*
 
+**[eBay Dead Stock Revival Planner](https://github.com/hasnaat-anjum/ebay-dead-stock-revival-planner)** — find stale and dead eBay listings, diagnose why they are not selling (low views, price/trust, watchers not buying, overstock), and get a prioritized markdown + relist action plan that never drops a price below your profit floor after fees — with aging buckets, health scores, capital-tied-up dashboard, CSV import and Seller Hub-ready action exports, the free local alternative to paid repricing suites. Built with Python (standard library only), no API key needed, for eBay sellers, marketplace sellers and small business owners. *(Daily Project Series — Day 35: Marketplace Seller Tools, 14 Dec 2026)*
+
 ### 🚀 Daily Project Series
 
 I ship **one practical project every day**, rotating through AI Automation,
@@ -160,6 +162,7 @@ marketers and small business owners.
 | 32 | Digital Marketing | [Client Marketing Report Builder](https://github.com/hasnaat-anjum/client-marketing-report-builder) |
 | 33 | SEO | [SEO Opportunity Finder](https://github.com/hasnaat-anjum/seo-opportunity-finder) |
 | 34 | eBay Dropshipping | [eBay VeRO Risk Checker](https://github.com/hasnaat-anjum/ebay-vero-risk-checker) |
+| 35 | Marketplace Seller Tools | [eBay Dead Stock Revival Planner](https://github.com/hasnaat-anjum/ebay-dead-stock-revival-planner) |
 
 ### 📊 GitHub stats
 
