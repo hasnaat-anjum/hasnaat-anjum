@@ -119,6 +119,8 @@ and small business owners. *(Daily Project Series — Day 3: SEO, 12 Nov 2026)*
 
 **[eBay Dead Stock Revival Planner](https://github.com/hasnaat-anjum/ebay-dead-stock-revival-planner)** — find stale and dead eBay listings, diagnose why they are not selling (low views, price/trust, watchers not buying, overstock), and get a prioritized markdown + relist action plan that never drops a price below your profit floor after fees — with aging buckets, health scores, capital-tied-up dashboard, CSV import and Seller Hub-ready action exports, the free local alternative to paid repricing suites. Built with Python (standard library only), no API key needed, for eBay sellers, marketplace sellers and small business owners. *(Daily Project Series — Day 35: Marketplace Seller Tools, 14 Dec 2026)*
 
+**[Website Care Report Builder](https://github.com/hasnaat-anjum/website-care-report-builder)** — log the maintenance work you do for each client website and send a polished monthly care report that proves your care plan is worth it: unlimited client sites on any platform (WordPress, Shopify, Webflow, custom), work log with plain-English details, monthly metrics (uptime, backups, updates, security, speed), domain/hosting/SSL renewal alerts, and a client-ready report exported as one self-contained HTML file with a ready-to-send email draft — the free offline alternative to paid WordPress-only care dashboards. Built with HTML, CSS and vanilla JavaScript, no backend and no account, for freelancers, small agencies and small business owners. *(Daily Project Series — Day 36: Frontend Development, 15 Dec 2026)*
+
 ### 🚀 Daily Project Series
 
 I ship **one practical project every day**, rotating through AI Automation,
@@ -163,6 +165,7 @@ marketers and small business owners.
 | 33 | SEO | [SEO Opportunity Finder](https://github.com/hasnaat-anjum/seo-opportunity-finder) |
 | 34 | eBay Dropshipping | [eBay VeRO Risk Checker](https://github.com/hasnaat-anjum/ebay-vero-risk-checker) |
 | 35 | Marketplace Seller Tools | [eBay Dead Stock Revival Planner](https://github.com/hasnaat-anjum/ebay-dead-stock-revival-planner) |
+| 36 | Frontend Development | [Website Care Report Builder](https://github.com/hasnaat-anjum/website-care-report-builder) |
 
 ### 📊 GitHub stats
 
