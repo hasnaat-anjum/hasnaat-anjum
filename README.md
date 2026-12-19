@@ -127,6 +127,8 @@ and small business owners. *(Daily Project Series — Day 3: SEO, 12 Nov 2026)*
 
 **[Keyword Cluster & Topical Map Builder](https://github.com/hasnaat-anjum/keyword-cluster-topical-map-builder)** — turn a raw keyword list into a page plan: intent-aware clusters that never merge "best X" with "buy X" or "how to clean X", pillar/spoke topical hubs with internal-link suggestions, cannibalization flags when several of your pages chase the same cluster, priority scores from volume, difficulty and CPC, and a week-by-week content calendar — the free local alternative to $58/month keyword-clustering tools and free tools capped at a few hundred keywords. Built with Python (standard library only), no API key needed, for freelancers, SEO consultants, marketers and small business owners. *(Daily Project Series — Day 39: SEO, 18 Dec 2026)*
 
+**[eBay Dropshipping Cash Flow Planner](https://github.com/hasnaat-anjum/ebay-dropshipping-cashflow-planner)** — work out how much cash you really need before eBay payouts land: simulate your shop day by day when you pay suppliers upfront but eBay holds payouts (~21 days for new sellers), find your required starting capital and safe orders/day, compare payout-hold scenarios, and forecast from your real orders CSV — because a profitable shop can still run dry. Built with Python (standard library only), no API key needed, for eBay dropshippers, sellers and small business owners. *(Daily Project Series — Day 40: eBay Dropshipping, 19 Dec 2026)*
+
 ### 🚀 Daily Project Series
 
 I ship **one practical project every day**, rotating through AI Automation,
@@ -175,6 +177,7 @@ marketers and small business owners.
 | 37 | AI Automation | [AI Knowledge Base Builder](https://github.com/hasnaat-anjum/ai-knowledge-base-builder) |
 | 38 | Digital Marketing | [Ad Spend Optimizer](https://github.com/hasnaat-anjum/ad-spend-optimizer) |
 | 39 | SEO | [Keyword Cluster & Topical Map Builder](https://github.com/hasnaat-anjum/keyword-cluster-topical-map-builder) |
+| 40 | eBay Dropshipping | [eBay Dropshipping Cash Flow Planner](https://github.com/hasnaat-anjum/ebay-dropshipping-cashflow-planner) |
 
 ### 📊 GitHub stats
 
