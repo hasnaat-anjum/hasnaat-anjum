@@ -129,6 +129,8 @@ and small business owners. *(Daily Project Series — Day 3: SEO, 12 Nov 2026)*
 
 **[eBay Dropshipping Cash Flow Planner](https://github.com/hasnaat-anjum/ebay-dropshipping-cashflow-planner)** — work out how much cash you really need before eBay payouts land: simulate your shop day by day when you pay suppliers upfront but eBay holds payouts (~21 days for new sellers), find your required starting capital and safe orders/day, compare payout-hold scenarios, and forecast from your real orders CSV — because a profitable shop can still run dry. Built with Python (standard library only), no API key needed, for eBay dropshippers, sellers and small business owners. *(Daily Project Series — Day 40: eBay Dropshipping, 19 Dec 2026)*
 
+**[eBay Promoted Listings Optimizer](https://github.com/hasnaat-anjum/ebay-promoted-listings-optimizer)** — find the ad rate each listing can actually afford: join your Seller Hub Promoted Listings report to your real per-item costs and get each listing's break-even ad rate, the share of credited sales the ad must truly have caused, and a PAUSE / LOWER RATE / KEEP / TEST RAISE / FIX LISTING verdict with a capped test rate — plus campaign rollups, a rate ladder for new products, and snapshot compare to prove a rate change worked. Built with Python (standard library only), no API key needed, your data stays local, for eBay sellers, dropshippers and small business owners. *(Daily Project Series — Day 41: Marketplace Seller Tools, 20 Dec 2026)*
+
 ### 🚀 Daily Project Series
 
 I ship **one practical project every day**, rotating through AI Automation,
@@ -178,6 +180,7 @@ marketers and small business owners.
 | 38 | Digital Marketing | [Ad Spend Optimizer](https://github.com/hasnaat-anjum/ad-spend-optimizer) |
 | 39 | SEO | [Keyword Cluster & Topical Map Builder](https://github.com/hasnaat-anjum/keyword-cluster-topical-map-builder) |
 | 40 | eBay Dropshipping | [eBay Dropshipping Cash Flow Planner](https://github.com/hasnaat-anjum/ebay-dropshipping-cashflow-planner) |
+| 41 | Marketplace Seller Tools | [eBay Promoted Listings Optimizer](https://github.com/hasnaat-anjum/ebay-promoted-listings-optimizer) |
 
 ### 📊 GitHub stats
 
