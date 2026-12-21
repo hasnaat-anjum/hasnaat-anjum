@@ -131,6 +131,8 @@ and small business owners. *(Daily Project Series — Day 3: SEO, 12 Nov 2026)*
 
 **[eBay Promoted Listings Optimizer](https://github.com/hasnaat-anjum/ebay-promoted-listings-optimizer)** — find the ad rate each listing can actually afford: join your Seller Hub Promoted Listings report to your real per-item costs and get each listing's break-even ad rate, the share of credited sales the ad must truly have caused, and a PAUSE / LOWER RATE / KEEP / TEST RAISE / FIX LISTING verdict with a capped test rate — plus campaign rollups, a rate ladder for new products, and snapshot compare to prove a rate change worked. Built with Python (standard library only), no API key needed, your data stays local, for eBay sellers, dropshippers and small business owners. *(Daily Project Series — Day 41: Marketplace Seller Tools, 20 Dec 2026)*
 
+**[Freelance Retainer Manager](https://github.com/hasnaat-anjum/freelance-retainer-manager)** — track every monthly retainer client in one place: included hours, rollover (none / capped / full), billing-increment rounding, goodwill work that does not eat the allowance, usage and projection alerts before a client runs over, exact overage fees, effective hourly rate, renewal countdowns, close-period snapshots that carry rollover into next month, and a client-ready report exported as one self-contained HTML file — the free offline alternative to paid retainer / hour-bank SaaS. Built with HTML, CSS and vanilla JavaScript, no backend and no account, for freelancers, small agencies and small business owners. *(Daily Project Series — Day 42: Frontend Development, 21 Dec 2026)*
+
 ### 🚀 Daily Project Series
 
 I ship **one practical project every day**, rotating through AI Automation,
@@ -181,6 +183,7 @@ marketers and small business owners.
 | 39 | SEO | [Keyword Cluster & Topical Map Builder](https://github.com/hasnaat-anjum/keyword-cluster-topical-map-builder) |
 | 40 | eBay Dropshipping | [eBay Dropshipping Cash Flow Planner](https://github.com/hasnaat-anjum/ebay-dropshipping-cashflow-planner) |
 | 41 | Marketplace Seller Tools | [eBay Promoted Listings Optimizer](https://github.com/hasnaat-anjum/ebay-promoted-listings-optimizer) |
+| 42 | Frontend Development | [Freelance Retainer Manager](https://github.com/hasnaat-anjum/freelance-retainer-manager) |
 
 ### 📊 GitHub stats
 
