@@ -133,6 +133,8 @@ and small business owners. *(Daily Project Series — Day 3: SEO, 12 Nov 2026)*
 
 **[Freelance Retainer Manager](https://github.com/hasnaat-anjum/freelance-retainer-manager)** — track every monthly retainer client in one place: included hours, rollover (none / capped / full), billing-increment rounding, goodwill work that does not eat the allowance, usage and projection alerts before a client runs over, exact overage fees, effective hourly rate, renewal countdowns, close-period snapshots that carry rollover into next month, and a client-ready report exported as one self-contained HTML file — the free offline alternative to paid retainer / hour-bank SaaS. Built with HTML, CSS and vanilla JavaScript, no backend and no account, for freelancers, small agencies and small business owners. *(Daily Project Series — Day 42: Frontend Development, 21 Dec 2026)*
 
+**[AI Support Ticket Triage](https://github.com/hasnaat-anjum/ai-support-ticket-triage)** — triage customer support tickets like a support lead: category and sentiment detection, P1–P4 priority with transparent reasons, escalation flags (legal, churn, outage, VIP), business-hours SLA deadlines with breach alerts, routing queues, duplicate detection, missing-info checklists and ready-to-send first-response drafts in three tones — the free local alternative to paid Zendesk/Freshdesk AI. Built with Python (stdlib only, no API key) for freelancers, small businesses and support teams. *(Daily Project Series — Day 43: AI Automation, 22 Dec 2026)*
+
 ### 🚀 Daily Project Series
 
 I ship **one practical project every day**, rotating through AI Automation,
@@ -184,6 +186,7 @@ marketers and small business owners.
 | 40 | eBay Dropshipping | [eBay Dropshipping Cash Flow Planner](https://github.com/hasnaat-anjum/ebay-dropshipping-cashflow-planner) |
 | 41 | Marketplace Seller Tools | [eBay Promoted Listings Optimizer](https://github.com/hasnaat-anjum/ebay-promoted-listings-optimizer) |
 | 42 | Frontend Development | [Freelance Retainer Manager](https://github.com/hasnaat-anjum/freelance-retainer-manager) |
+| 43 | AI Automation | [AI Support Ticket Triage](https://github.com/hasnaat-anjum/ai-support-ticket-triage) |
 
 ### 📊 GitHub stats
 
