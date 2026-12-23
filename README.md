@@ -135,6 +135,8 @@ and small business owners. *(Daily Project Series — Day 3: SEO, 12 Nov 2026)*
 
 **[AI Support Ticket Triage](https://github.com/hasnaat-anjum/ai-support-ticket-triage)** — triage customer support tickets like a support lead: category and sentiment detection, P1–P4 priority with transparent reasons, escalation flags (legal, churn, outage, VIP), business-hours SLA deadlines with breach alerts, routing queues, duplicate detection, missing-info checklists and ready-to-send first-response drafts in three tones — the free local alternative to paid Zendesk/Freshdesk AI. Built with Python (stdlib only, no API key) for freelancers, small businesses and support teams. *(Daily Project Series — Day 43: AI Automation, 22 Dec 2026)*
 
+**[A/B Test Experiment Manager](https://github.com/hasnaat-anjum/ab-test-experiment-manager)** — plan, run and analyze marketing A/B tests properly: sample-size planning with MDE sensitivity, multi-variant tracking with CSV import, significance and confidence intervals with Bonferroni correction, Bayesian probability a variant really beats control, SRM traffic-split check, revenue-per-visitor impact projection, plain-English ship / keep-running / stop verdicts and a decision log — the free local alternative to paid experimentation platforms and one-shot p-value calculators. Built with Python (stdlib only, no API key) for marketers, freelancers and small business owners. *(Daily Project Series — Day 44: Digital Marketing, 23 Dec 2026)*
+
 ### 🚀 Daily Project Series
 
 I ship **one practical project every day**, rotating through AI Automation,
@@ -187,6 +189,7 @@ marketers and small business owners.
 | 41 | Marketplace Seller Tools | [eBay Promoted Listings Optimizer](https://github.com/hasnaat-anjum/ebay-promoted-listings-optimizer) |
 | 42 | Frontend Development | [Freelance Retainer Manager](https://github.com/hasnaat-anjum/freelance-retainer-manager) |
 | 43 | AI Automation | [AI Support Ticket Triage](https://github.com/hasnaat-anjum/ai-support-ticket-triage) |
+| 44 | Digital Marketing | [A/B Test Experiment Manager](https://github.com/hasnaat-anjum/ab-test-experiment-manager) |
 
 ### 📊 GitHub stats
 
