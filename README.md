@@ -137,6 +137,8 @@ and small business owners. *(Daily Project Series — Day 3: SEO, 12 Nov 2026)*
 
 **[A/B Test Experiment Manager](https://github.com/hasnaat-anjum/ab-test-experiment-manager)** — plan, run and analyze marketing A/B tests properly: sample-size planning with MDE sensitivity, multi-variant tracking with CSV import, significance and confidence intervals with Bonferroni correction, Bayesian probability a variant really beats control, SRM traffic-split check, revenue-per-visitor impact projection, plain-English ship / keep-running / stop verdicts and a decision log — the free local alternative to paid experimentation platforms and one-shot p-value calculators. Built with Python (stdlib only, no API key) for marketers, freelancers and small business owners. *(Daily Project Series — Day 44: Digital Marketing, 23 Dec 2026)*
 
+**[SEO Log File Analyzer](https://github.com/hasnaat-anjum/seo-log-file-analyzer)** — see what Googlebot, Bingbot and the AI crawlers actually crawl on your site, straight from your Apache/Nginx access logs: per-bot crawl share, crawl-budget waste (404s, parameter URLs, redirects, assets), a crawl-health score, sitemap pages bots never visit, slow and stale pages, and prioritised fixes with real numbers — free, local and unlimited, no API key. Built with Python for freelancers, sellers and small business owners. *(Daily Project Series — Day 45: SEO, 24 Dec 2026)*
+
 ### 🚀 Daily Project Series
 
 I ship **one practical project every day**, rotating through AI Automation,
@@ -190,6 +192,7 @@ marketers and small business owners.
 | 42 | Frontend Development | [Freelance Retainer Manager](https://github.com/hasnaat-anjum/freelance-retainer-manager) |
 | 43 | AI Automation | [AI Support Ticket Triage](https://github.com/hasnaat-anjum/ai-support-ticket-triage) |
 | 44 | Digital Marketing | [A/B Test Experiment Manager](https://github.com/hasnaat-anjum/ab-test-experiment-manager) |
+| 45 | SEO | [SEO Log File Analyzer](https://github.com/hasnaat-anjum/seo-log-file-analyzer) |
 
 ### 📊 GitHub stats
 
