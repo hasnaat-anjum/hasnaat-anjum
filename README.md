@@ -139,6 +139,8 @@ and small business owners. *(Daily Project Series — Day 3: SEO, 12 Nov 2026)*
 
 **[SEO Log File Analyzer](https://github.com/hasnaat-anjum/seo-log-file-analyzer)** — see what Googlebot, Bingbot and the AI crawlers actually crawl on your site, straight from your Apache/Nginx access logs: per-bot crawl share, crawl-budget waste (404s, parameter URLs, redirects, assets), a crawl-health score, sitemap pages bots never visit, slow and stale pages, and prioritised fixes with real numbers — free, local and unlimited, no API key. Built with Python for freelancers, sellers and small business owners. *(Daily Project Series — Day 45: SEO, 24 Dec 2026)*
 
+**[eBay Dropshipping Tracking Guard](https://github.com/hasnaat-anjum/ebay-dropshipping-tracking-guard)** — validate supplier tracking numbers before you upload them to eBay and protect your valid-tracking rate: carrier detection with real check-digit validation (S10, UPS 1Z, FedEx), Excel scientific-notation and placeholder detection, duplicate / carrier-mismatch / Amazon TBA flags, business-day handling-deadline checks, a projection against the 95% Top Rated threshold, and a clean eBay bulk tracking-upload CSV with only the safe rows — free, local and offline, no API key. Built with Python for eBay dropshippers, sellers and small business owners. *(Daily Project Series — Day 46: eBay Dropshipping, 25 Dec 2026)*
+
 ### 🚀 Daily Project Series
 
 I ship **one practical project every day**, rotating through AI Automation,
@@ -193,6 +195,7 @@ marketers and small business owners.
 | 43 | AI Automation | [AI Support Ticket Triage](https://github.com/hasnaat-anjum/ai-support-ticket-triage) |
 | 44 | Digital Marketing | [A/B Test Experiment Manager](https://github.com/hasnaat-anjum/ab-test-experiment-manager) |
 | 45 | SEO | [SEO Log File Analyzer](https://github.com/hasnaat-anjum/seo-log-file-analyzer) |
+| 46 | eBay Dropshipping | [eBay Dropshipping Tracking Guard](https://github.com/hasnaat-anjum/ebay-dropshipping-tracking-guard) |
 
 ### 📊 GitHub stats
 
