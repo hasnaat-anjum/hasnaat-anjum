@@ -141,6 +141,8 @@ and small business owners. *(Daily Project Series — Day 3: SEO, 12 Nov 2026)*
 
 **[eBay Dropshipping Tracking Guard](https://github.com/hasnaat-anjum/ebay-dropshipping-tracking-guard)** — validate supplier tracking numbers before you upload them to eBay and protect your valid-tracking rate: carrier detection with real check-digit validation (S10, UPS 1Z, FedEx), Excel scientific-notation and placeholder detection, duplicate / carrier-mismatch / Amazon TBA flags, business-day handling-deadline checks, a projection against the 95% Top Rated threshold, and a clean eBay bulk tracking-upload CSV with only the safe rows — free, local and offline, no API key. Built with Python for eBay dropshippers, sellers and small business owners. *(Daily Project Series — Day 46: eBay Dropshipping, 25 Dec 2026)*
 
+**[Marketplace Seller Bookkeeper](https://github.com/hasnaat-anjum/marketplace-seller-bookkeeper)** — free local bookkeeping built for eBay, Etsy and marketplace resellers: FIFO inventory lots so cost of goods is right even when you buy the same item at different prices, a sourcing mileage log, Schedule C expense categories, quarterly estimated-tax planning, SKU profitability after fees and shipping, and 1099-K reconciliation that shows why the form's gross amount is not your profit — no account, no API key, your sales data never leaves your computer. Built with Python for resellers, sellers and small business owners. *(Daily Project Series — Day 47: Marketplace Seller Tools, 26 Dec 2026)*
+
 ### 🚀 Daily Project Series
 
 I ship **one practical project every day**, rotating through AI Automation,
@@ -196,6 +198,7 @@ marketers and small business owners.
 | 44 | Digital Marketing | [A/B Test Experiment Manager](https://github.com/hasnaat-anjum/ab-test-experiment-manager) |
 | 45 | SEO | [SEO Log File Analyzer](https://github.com/hasnaat-anjum/seo-log-file-analyzer) |
 | 46 | eBay Dropshipping | [eBay Dropshipping Tracking Guard](https://github.com/hasnaat-anjum/ebay-dropshipping-tracking-guard) |
+| 47 | Marketplace Seller Tools | [Marketplace Seller Bookkeeper](https://github.com/hasnaat-anjum/marketplace-seller-bookkeeper) |
 
 ### 📊 GitHub stats
 
