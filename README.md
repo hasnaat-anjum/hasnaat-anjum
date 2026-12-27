@@ -143,6 +143,16 @@ and small business owners. *(Daily Project Series — Day 3: SEO, 12 Nov 2026)*
 
 **[Marketplace Seller Bookkeeper](https://github.com/hasnaat-anjum/marketplace-seller-bookkeeper)** — free local bookkeeping built for eBay, Etsy and marketplace resellers: FIFO inventory lots so cost of goods is right even when you buy the same item at different prices, a sourcing mileage log, Schedule C expense categories, quarterly estimated-tax planning, SKU profitability after fees and shipping, and 1099-K reconciliation that shows why the form's gross amount is not your profit — no account, no API key, your sales data never leaves your computer. Built with Python for resellers, sellers and small business owners. *(Daily Project Series — Day 47: Marketplace Seller Tools, 26 Dec 2026)*
 
+**[Visual Feedback Board](https://github.com/hasnaat-anjum/visual-feedback-board)** — pin
+client feedback exactly where the problem is: click a website screenshot to
+drop a numbered comment pin, track bugs, changes, questions and blockers by
+review round, watch an approval-readiness score, and export a self-contained
+HTML client report with screenshots and pins for sign-off. Unlimited boards,
+screens and pins — the tools that do this charge $29–49/month or cap free
+plans at one project. Built with HTML, CSS and vanilla JavaScript; free,
+offline, no account, screenshots never leave your browser. *(Daily Project
+Series — Day 48: Frontend Development, 27 Dec 2026)*
+
 ### 🚀 Daily Project Series
 
 I ship **one practical project every day**, rotating through AI Automation,
@@ -199,6 +209,7 @@ marketers and small business owners.
 | 45 | SEO | [SEO Log File Analyzer](https://github.com/hasnaat-anjum/seo-log-file-analyzer) |
 | 46 | eBay Dropshipping | [eBay Dropshipping Tracking Guard](https://github.com/hasnaat-anjum/ebay-dropshipping-tracking-guard) |
 | 47 | Marketplace Seller Tools | [Marketplace Seller Bookkeeper](https://github.com/hasnaat-anjum/marketplace-seller-bookkeeper) |
+| 48 | Frontend Development | [Visual Feedback Board](https://github.com/hasnaat-anjum/visual-feedback-board) |
 
 ### 📊 GitHub stats
 
