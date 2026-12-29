@@ -155,6 +155,13 @@ Series — Day 48: Frontend Development, 27 Dec 2026)*
 
 **[AI Automation Blueprint Builder](https://github.com/hasnaat-anjum/ai-automation-blueprint-builder)** — design an AI automation before you build it in n8n, Make or Zapier: blueprint the steps, then get a readiness score that catches unreachable steps, loops, high-risk actions with no human approval, unchecked AI output, missing error handling and branches with no fallback — plus monthly value vs cost, payback, a generated test plan, a platform build checklist and a client-ready spec. Built with Python for freelancers, agencies and small business owners; free, local, no API key. *(Daily Project Series — Day 49: AI Automation, 28 Dec 2026)*
 
+**[Creator Outreach & Campaign Manager](https://github.com/hasnaat-anjum/creator-outreach-campaign-manager)** — run
+influencer and UGC creator campaigns without the $49+/mo platforms: creator
+pipeline, vetting score with fake-follower flags, fair-rate estimator,
+outreach follow-ups, deliverables with disclosure and usage-rights alerts,
+and CPM/CPE/ROAS campaign reports. Built with Python for freelancers,
+agencies and small brands; free, local, no API key. *(Daily Project Series — Day 50: Digital Marketing, 29 Dec 2026)*
+
 ### 🚀 Daily Project Series
 
 I ship **one practical project every day**, rotating through AI Automation,
@@ -213,6 +220,7 @@ marketers and small business owners.
 | 47 | Marketplace Seller Tools | [Marketplace Seller Bookkeeper](https://github.com/hasnaat-anjum/marketplace-seller-bookkeeper) |
 | 48 | Frontend Development | [Visual Feedback Board](https://github.com/hasnaat-anjum/visual-feedback-board) |
 | 49 | AI Automation | [AI Automation Blueprint Builder](https://github.com/hasnaat-anjum/ai-automation-blueprint-builder) |
+| 50 | Digital Marketing | [Creator Outreach & Campaign Manager](https://github.com/hasnaat-anjum/creator-outreach-campaign-manager) |
 
 ### 📊 GitHub stats
 
