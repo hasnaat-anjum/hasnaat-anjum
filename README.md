@@ -162,6 +162,8 @@ outreach follow-ups, deliverables with disclosure and usage-rights alerts,
 and CPM/CPE/ROAS campaign reports. Built with Python for freelancers,
 agencies and small brands; free, local, no API key. *(Daily Project Series — Day 50: Digital Marketing, 29 Dec 2026)*
 
+**[Backlink Audit & Link Building Manager](https://github.com/hasnaat-anjum/backlink-audit-link-manager)** — audit your backlinks from the CSV exports you already have: new and lost links between snapshots, anchor-text mix, toxic-looking domains flagged with plain reasons, a safe disavow file builder, competitor-gap link prospects scored for outreach, and a follow-up tracker. Built with Python for SEOs, freelancers and small business owners; free, local, no API key. *(Daily Project Series — Day 51: SEO, 30 Dec 2026)*
+
 ### 🚀 Daily Project Series
 
 I ship **one practical project every day**, rotating through AI Automation,
@@ -221,6 +223,7 @@ marketers and small business owners.
 | 48 | Frontend Development | [Visual Feedback Board](https://github.com/hasnaat-anjum/visual-feedback-board) |
 | 49 | AI Automation | [AI Automation Blueprint Builder](https://github.com/hasnaat-anjum/ai-automation-blueprint-builder) |
 | 50 | Digital Marketing | [Creator Outreach & Campaign Manager](https://github.com/hasnaat-anjum/creator-outreach-campaign-manager) |
+| 51 | SEO | [Backlink Audit & Link Building Manager](https://github.com/hasnaat-anjum/backlink-audit-link-manager) |
 
 ### 📊 GitHub stats
 
