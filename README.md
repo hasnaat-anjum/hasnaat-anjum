@@ -166,6 +166,8 @@ agencies and small brands; free, local, no API key. *(Daily Project Series — D
 
 **[eBay Dropshipping Repricer Guard](https://github.com/hasnaat-anjum/ebay-dropshipping-repricer-guard)** — reprice against eBay competitors without ever breaking your minimum profit: five strategies (undercut, match, within-percent, premium, hold) on total price including shipping, a hard profit floor after eBay fees, junk-competitor filtering (your own listings, used items, outliers), move caps, cooldown, history simulation and an eBay bulk-revise export. Built with Python for eBay dropshippers and sellers; free, local, no API key. *(Daily Project Series — Day 52: eBay Dropshipping, 31 Dec 2026)*
 
+**[Marketplace Pick & Pack Planner](https://github.com/hasnaat-anjum/marketplace-pick-pack-planner)** — pick and pack orders from every channel in one batch without paid shipping software: import eBay/Etsy orders, create carrier pick waves with a bin-sorted pick list, reserve stock, verify every pack before it ships, and print packing slips plus a shipping manifest with ship-by alerts. Built with Python for marketplace sellers; free, local, no API key. *(Daily Project Series — Day 53: Marketplace / eBay Seller Tools, 1 Jan 2027)*
+
 ### 🚀 Daily Project Series
 
 I ship **one practical project every day**, rotating through AI Automation,
@@ -227,6 +229,7 @@ marketers and small business owners.
 | 50 | Digital Marketing | [Creator Outreach & Campaign Manager](https://github.com/hasnaat-anjum/creator-outreach-campaign-manager) |
 | 51 | SEO | [Backlink Audit & Link Building Manager](https://github.com/hasnaat-anjum/backlink-audit-link-manager) |
 | 52 | eBay Dropshipping | [eBay Dropshipping Repricer Guard](https://github.com/hasnaat-anjum/ebay-dropshipping-repricer-guard) |
+| 53 | Marketplace / eBay Seller Tools | [Marketplace Pick & Pack Planner](https://github.com/hasnaat-anjum/marketplace-pick-pack-planner) |
 
 ### 📊 GitHub stats
 
